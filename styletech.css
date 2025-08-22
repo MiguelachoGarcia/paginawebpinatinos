@@ -1,0 +1,157 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+body {
+background-color: rgb(139, 224, 144);
+color: white;
+}
+
+.titulo{
+    text-align: center;
+    font-size: 36px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.contenido-parrafo{
+    font-size: 26px;
+    font-family: 'Monserrat', sans-serif;
+}
+
+.presentacion-main {
+    width: 100%; /* el contenedor ocupa todo el ancho */
+}
+
+.presentacion-main .imagen {
+    width: 100%;   /* la imagen ocupa todo el ancho del contenedor */
+    height: auto;  /* mantiene la proporción original */
+    display: block; /* elimina espacio extra debajo de la imagen */
+}
+.presentacion-section{
+    width: 615px;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.hypervinculo{
+    display: flex;
+    justify-content: space-between;
+}
+
+.link{
+    background-color: aqua;
+    width: 280px;
+    border-radius: 16px;
+    font-family: 'Monserrat', sans-serif;
+    font-size: 24px;
+    text-decoration: none;
+    margin: 20px;
+    text-align: center;
+}
+
+.imagen{
+    border-radius: 0px;
+    box-shadow: 0 0 30px 10px rgba(100, 200, 255, 0.5); 
+}
+
+.pie{
+    text-align: center;
+    font-size: 20px;
+    font-family: 'Monserrat', sans-serif;
+}
+
+/* Estilos para el navbar */
+.navbar {
+    background-color: white;
+    overflow: hidden;
+    font-family: 'Monserrat', sans-serif;
+    font-size: 22px;
+}
+
+.navbar a {
+    float: left;
+    display: block;
+    color: black;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    background-color: yellow;
+    color: rgb(241, 12, 12);
+}
+
+.navbar-toggle {
+    display: inline-block;
+    color: white;
+    cursor: pointer;
+}
+
+/* Estilos para el sidenav */
+
+.sidenav {
+    height: 100%;
+    width: 0; /* Establecer el ancho inicial en 0 */
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: #111;
+    overflow-x: hidden;
+    transition: 0.5s;
+    padding-top: 60px;
+    font-family: 'Monserrat', sans-serif;
+    font-size: 22px;
+}
+
+.sidenav a {
+    padding: 10px 15px;
+    text-decoration: none;
+    font-size: 20px;
+    color: #818181;
+    display: block;
+    transition: 0.3s;
+}
+
+.sidenav a:hover {
+    background-color: yellow;
+    color: #f40a0a;
+}
+
+.sidenav .closebtn {
+    position: absolute;
+    top: 0;
+    right: 25px;
+    font-size: 36px;
+    margin-left: 50px;
+}
+.logo-container{
+    text-align: center; /*centra horizontalmente */
+    margin: 20px 0; /* Espacio arriba y abajo */
+}
+
+.logo-container img {
+    max-width: 250px; /* Ajusta el tamaño del logo */
+    height: auto; /* Mantiene proporción */
+}
+.topbar {
+    background-color: #007bff; /* Azul estilo bootstrap */
+    color: white;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif; /* Nueva Fuente de Google */
+    position: fixed; /*Barra fija */
+    top: 0; /* Pegada arriba */
+    left: 0;
+    width: 100%; /*Ocupar todo el ancho */
+    z-index: 1000; /* Encima de todo */
+    padding: 12px 0;  /* Ajusta la altura de la barra */
+    line-height: 1;  /* Evita desajustes verticales */
+}
+/* Para que el header no quede tapado por la barra */
+header {
+    margin-top: 45px; /* Ajusta según el alto de la topbar */
+}

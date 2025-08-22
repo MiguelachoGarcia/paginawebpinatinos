@@ -1,0 +1,53 @@
+/* Reset básico */
+body, html {
+   margin: 0;
+   padding: 0;
+   font-family: 'Monserrat', sans-serif;
+}
+
+/* Header */
+header {
+   background-color: #007BFF; /* Azul */
+   color: white;
+   padding: 15px;
+   text-align: center;
+   position: fixed;
+   width: 100%;
+   top: 0;
+   left: 0;
+   z-index: 1000;
+}
+
+/* Navbar */
+.navbar {
+   display: flex;
+   justify-content: center;
+   gap: 20px;
+}
+
+.navbar a {
+   color: white;
+   text-decoration: none;
+   font-weight: bold;
+   transition: 0.3s;
+}
+
+.navbar a:hover {
+   text-decoration: underline;
+   color: #FFD700; /* Amarillo al pasar el mouse */
+}
+
+/* Contenido principal */
+main {
+   margin-top: 100px; /* para que no quede debajo del header */
+   padding: 20px;
+   text-align: center;
+}
+
+/* Footer */
+footer {
+   background-color: #f2f2f2;
+   text-align: center;
+   padding: 15px;
+   margin-top: 30px;
+}
